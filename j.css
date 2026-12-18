@@ -1,0 +1,30 @@
+/* the background strobe and centering */
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: sans-serif;
+    text-align: center;
+    animation: flash 0.5s infinite;
+}
+
+/* Updated image logic to swap the actual source file */
+#j_img { 
+    width: 300px; 
+    /* We use steps(1) so it flips instantly without trying to fade */
+    animation: swap_images 0.5s infinite steps(1); 
+}
+
+/* background Logic */
+@keyframes flash {
+    0%, 49% { background-color: #ff0040; }
+    50%, 100% { background-color: #000000; }
+}
+
+/* image swap Logic */
+@keyframes swap_images {
+    0%, 49% { content: url("https://codehs.com/uploads/0402870f043b07af2628b5a8834f887e); }
+    50%, 100% { content: url("https://codehs.com/uploads/6775002acbe07282714679ceee6af56f"); }
+}

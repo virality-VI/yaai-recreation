@@ -1,0 +1,30 @@
+<head>
+    <title>click once</title>
+    <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Mouse-cursor-hand-pointer.svg/1280px-Mouse-cursor-hand-pointer.svg.png">
+    <link rel="Stylesheet" href="/idiot_index.css">
+    
+    <body><strong>click</strong></body><br>
+    <br>
+    <br>
+    WARNING: flashing lights
+</head>
+
+<script>
+  // redirect
+  const redirectUser = () => {
+    const pages = ['/idiot.html', '/jay.html'];
+    const randomPage = pages[Math.floor(Math.random() * pages.length)];
+    window.location.href = randomPage;
+  };
+
+  // mouse
+  window.addEventListener('click', redirectUser);
+
+  // key press
+  window.addEventListener('keydown', redirectUser);
+</script>
+
+<!-- fallback for losers without javascript compatible pcs -->
+<noscript>
+  <p>Please <a href="/idiot.html">click here</a> to continue.</p>
+</noscript>
